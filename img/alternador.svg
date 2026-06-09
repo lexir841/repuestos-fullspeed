@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#1a1a1a"/>
+  <!-- Carcasa principal -->
+  <ellipse cx="150" cy="105" rx="80" ry="78" fill="#444" stroke="#333" stroke-width="2"/>
+  <ellipse cx="150" cy="105" rx="68" ry="66" fill="#333"/>
+  <!-- Ventilación trasera (rejillas) -->
+  <line x1="110" y1="52" x2="190" y2="52" stroke="#222" stroke-width="4"/>
+  <line x1="108" y1="62" x2="192" y2="62" stroke="#222" stroke-width="4"/>
+  <line x1="110" y1="72" x2="190" y2="72" stroke="#222" stroke-width="4"/>
+  <!-- Núcleo central -->
+  <ellipse cx="150" cy="105" rx="35" ry="35" fill="#555" stroke="#444" stroke-width="2"/>
+  <ellipse cx="150" cy="105" rx="18" ry="18" fill="#222" stroke="#444" stroke-width="2"/>
+  <!-- Eje -->
+  <rect x="228" y="99" width="30" height="12" rx="4" fill="#888" stroke="#666" stroke-width="1.5"/>
+  <!-- Polea -->
+  <ellipse cx="238" cy="105" rx="10" ry="18" fill="#777" stroke="#555" stroke-width="2"/>
+  <line x1="238" y1="87" x2="238" y2="123" stroke="#555" stroke-width="3"/>
+  <!-- Conector eléctrico -->
+  <rect x="42" y="90" width="25" height="32" rx="4" fill="#222" stroke="#e63a00" stroke-width="2"/>
+  <circle cx="52" cy="100" r="4" fill="#e63a00"/>
+  <circle cx="60" cy="100" r="4" fill="#777"/>
+  <circle cx="52" cy="112" r="4" fill="#777"/>
+  <circle cx="60" cy="112" r="4" fill="#e63a00"/>
+  <!-- Etiqueta -->
+  <rect x="118" y="96" width="64" height="18" rx="3" fill="#e63a00"/>
+  <text x="150" y="109" font-family="Arial" font-size="9" font-weight="bold" fill="white" text-anchor="middle">FULL SPEED 90A</text>
+  <text x="150" y="195" font-family="Arial" font-size="11" fill="#aaa" text-anchor="middle">Alternador Remanufacturado</text>
+</svg>

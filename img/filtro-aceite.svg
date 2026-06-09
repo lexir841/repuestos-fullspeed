@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#1a1a1a"/>
+  <!-- Cuerpo del filtro -->
+  <rect x="105" y="60" width="90" height="110" rx="10" fill="#888" stroke="#555" stroke-width="2"/>
+  <!-- Tapa superior -->
+  <rect x="110" y="50" width="80" height="20" rx="5" fill="#aaa" stroke="#777" stroke-width="1.5"/>
+  <!-- Rosca superior -->
+  <rect x="128" y="38" width="44" height="16" rx="4" fill="#777" stroke="#555" stroke-width="1.5"/>
+  <!-- Líneas decorativas -->
+  <rect x="105" y="90" width="90" height="6" fill="#666"/>
+  <rect x="105" y="110" width="90" height="6" fill="#666"/>
+  <rect x="105" y="130" width="90" height="6" fill="#666"/>
+  <!-- Logo en el cuerpo -->
+  <rect x="120" y="148" width="60" height="14" rx="3" fill="#e63a00"/>
+  <text x="150" y="159" font-family="Arial" font-size="9" font-weight="bold" fill="white" text-anchor="middle">FULL SPEED</text>
+  <!-- Etiqueta -->
+  <text x="150" y="195" font-family="Arial" font-size="12" fill="#aaa" text-anchor="middle">Filtro de Aceite</text>
+</svg>
